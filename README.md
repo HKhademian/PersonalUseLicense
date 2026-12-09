@@ -46,7 +46,7 @@ A proprietary, source-available license and companion template suite for softwar
    - In `TERMS_OF_USE.md`, update the mandatory-law example under *No responsibility or liability* to match your governing law.
    - In `CONTRIBUTOR_LICENSE_AGREEMENT.md`, review *Copyright and authorship* (written for civil-law jurisdictions where copyright itself cannot be transferred and exclusive usage rights are granted instead; adapt if using a common-law copyright assignment).
 4. **Add a visible link** from your README and hosted product UI/footer to `LICENSE` and `TERMS_OF_USE.md`.
-5. **Keep or remove the informational footer:** `templates/LICENSE` and `templates/TERMS_OF_USE.md` include a non-governing provenance footer pinned to a template version (for example, `v1.0.0`). Keeping it helps others discover the canonical license, while your local copy remains the sole governing text; remove both the footer and the "Personal Use License" name if you modify substantive terms.
+5. **Keep or remove the informational footer:** `templates/LICENSE` and `templates/TERMS_OF_USE.md` include a non-governing provenance footer pinned to a template version (for example, `v1.0.1`). Keeping it helps others discover the canonical license, while your local copy remains the sole governing text; remove both the footer and the "Personal Use License" name if you modify substantive terms.
 6. **Verify no `<...>` placeholders remain** before publishing.
 
 ### Placeholder Reference
@@ -63,6 +63,15 @@ A proprietary, source-available license and companion template suite for softwar
 | `<CONTACT_TARGET>` | Repository URL, contact page, or email for licensing inquiries | `the project repository` |
 | `<MANDATORY_LAW_REFERENCE>` | Optional reference to mandatory local statutory limits in `TERMS_OF_USE.md` | `applicable mandatory consumer and liability statutes` |
 | `<COPYRIGHT_LAW_CLAUSE>` | Applicable copyright-transferability / exclusive-usage-rights clause in the CLA | Statutory reference or common-law assignment clause |
+
+---
+
+## Third-Party Dependencies
+
+The Personal Use License governs your project's own materials, integrations, modifications, and combined product—not standalone third-party libraries:
+
+- Third-party dependencies remain under their own licenses and notice requirements (for example, documented in a `THIRD_PARTY_NOTICES` file when bundled or distributed).
+- Prefer permissive dependencies (`MIT`, `BSD`, `ISC`, `Apache-2.0`). Avoid strong copyleft dependencies (`GPL`, `AGPL`) in distributed or combined works unless you hold a separate compatible license, as their reciprocity obligations conflict with proprietary source restrictions.
 
 ---
 
