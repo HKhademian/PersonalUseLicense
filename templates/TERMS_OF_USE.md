@@ -37,3 +37,7 @@ The statutory savings clause in section 8 of the [Personal Use License](LICENSE)
 ## Contact and separate licenses
 
 Any commercial, automated, modification, or redistribution permission must be recorded in a separate written agreement signed by the Maintainer. A request or discussion alone does not grant permission. The agreement must state its scope, duration, and the benefit or compensation due to the Maintainer. Inquiries may be directed to <CONTACT_TARGET>.
+
+---
+
+*Template information (non-governing): Based on Personal Use License Use Terms v1.0.0 ([repository](https://github.com/HKhademian/PersonalUseLicense), [v1.0.0](https://github.com/HKhademian/PersonalUseLicense/tree/v1.0.0)). Only the text in this file governs <PROJECT_NAME>. Remove this note if substantive terms are modified.*
