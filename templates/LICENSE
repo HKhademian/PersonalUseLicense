@@ -53,3 +53,7 @@ The Maintainer reserves the right at any time to change, modify, supersede, rest
 Statutory permissions, exceptions, authorship rights, and liability that cannot be waived or excluded remain unaffected. This clause applies throughout this license and the [<PROJECT_NAME> Use Terms](TERMS_OF_USE.md). The Use Terms describe the hosted service, personal use, automated access, and accuracy notice. If a separate written license conflicts with this document, the signed separate license controls for the use it expressly covers.
 
 For permissions, commercial licensing, or automated text and data mining, contact the Maintainer via <CONTACT_TARGET>.
+
+---
+
+*Template information (non-governing): Based on Personal Use License v1.0.0 ([repository](https://github.com/HKhademian/PersonalUseLicense), [v1.0.0](https://github.com/HKhademian/PersonalUseLicense/tree/v1.0.0)). Only the text in this file governs <PROJECT_NAME>. Remove this note and the "Personal Use License" name if substantive terms are modified.*
