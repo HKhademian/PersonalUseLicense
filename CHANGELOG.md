@@ -8,6 +8,17 @@ This repository uses [Semantic Versioning](https://semver.org/) (`MAJOR.MINOR.PA
 - **MINOR**: New templates, non-breaking clarifying clauses, or additional placeholders and adoption guidance.
 - **PATCH**: Editorial, formatting, or documentation fixes that do not alter legal meaning.
 
+## [1.0.1] - 2026-12-09
+
+### Added
+
+- Clarified in `templates/LICENSE` (section 2) and `templates/TERMS_OF_USE.md` that third-party libraries and components remain governed by their own respective licenses and notices, without granting rights to the adopting project's own code or combined work.
+- Documented third-party dependency scope and copyleft compatibility guidance in `README.md`.
+
+### Changed
+
+- Updated the non-governing template provenance footer in `templates/LICENSE` and `templates/TERMS_OF_USE.md` to `v1.0.1`.
+
 ## [1.0.0] - 2026-12-09
 
 ### Added
