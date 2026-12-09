@@ -3,6 +3,7 @@
 A proprietary, source-available license and companion template suite for software and hosted products that are **free for individual personal use and internal small-business use**, while reserving **source-code reuse, modification, redistribution, client-facing consulting, third-party service provision, and automated data extraction**.
 
 > **Not Open-Source Software:** Making source code publicly visible under this license does not grant open-source rights.
+> **Scope Across History:** Unless explicitly excluded in writing by the Maintainer, the license covers the current version and all previous revisions, commits, releases, branches, tags, and archived copies of the project.
 > **Not Legal Advice:** These templates are provided for drafting convenience only and must be reviewed with qualified legal counsel for your product and jurisdiction before use.
 
 ---
