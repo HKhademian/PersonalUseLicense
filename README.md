@@ -4,6 +4,7 @@ A proprietary, source-available license and companion template suite for softwar
 
 > **Not Open-Source Software:** Making source code publicly visible under this license does not grant open-source rights.
 > **Scope Across History:** Unless explicitly excluded in writing by the Maintainer, the license covers the current version and all previous revisions, commits, releases, branches, tags, and archived copies of the project.
+> **Momentary Grant & Future Changes:** Any permission is strictly momentary and applies only while actively in effect; the Maintainer reserves the right to make future changes for any preexisting distributions, and no previous or future access outside the active period is covered.
 > **Not Legal Advice:** These templates are provided for drafting convenience only and must be reviewed with qualified legal counsel for your product and jurisdiction before use.
 
 ---
