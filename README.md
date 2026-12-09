@@ -30,6 +30,7 @@ A proprietary, source-available license and companion template suite for softwar
 | [`templates/CONTRIBUTOR_LICENSE_AGREEMENT.md`](templates/CONTRIBUTOR_LICENSE_AGREEMENT.md) | Companion **Contributor License Agreement (CLA)** granting the Maintainer exclusive worldwide rights of use in accepted contributions while preserving non-waivable statutory authorship rights. |
 | [`templates/CONTRIBUTING.md`](templates/CONTRIBUTING.md) | Companion **Contributing Guide** requiring prior written Maintainer authorization and a signed CLA before submitting or merging changes. |
 | [`LICENSE`](LICENSE) | Template distribution terms governing copying, placeholder completion, and renamed derivatives of this repository. |
+| [`CHANGELOG.md`](CHANGELOG.md) | Release history and Semantic Versioning policy (`MAJOR.MINOR.PATCH`) for the template suite. |
 
 ---
 
@@ -45,7 +46,8 @@ A proprietary, source-available license and companion template suite for softwar
    - In `TERMS_OF_USE.md`, update the mandatory-law example under *No responsibility or liability* to match your governing law.
    - In `CONTRIBUTOR_LICENSE_AGREEMENT.md`, review *Copyright and authorship* (written for civil-law jurisdictions where copyright itself cannot be transferred and exclusive usage rights are granted instead; adapt if using a common-law copyright assignment).
 4. **Add a visible link** from your README and hosted product UI/footer to `LICENSE` and `TERMS_OF_USE.md`.
-5. **Verify no `<...>` placeholders remain** before publishing.
+5. **Keep or remove the informational footer:** `templates/LICENSE` and `templates/TERMS_OF_USE.md` include a non-governing provenance footer pinned to a template version (for example, `v1.0.0`). Keeping it helps others discover the canonical license, while your local copy remains the sole governing text; remove both the footer and the "Personal Use License" name if you modify substantive terms.
+6. **Verify no `<...>` placeholders remain** before publishing.
 
 ### Placeholder Reference
 
@@ -61,6 +63,18 @@ A proprietary, source-available license and companion template suite for softwar
 | `<CONTACT_TARGET>` | Repository URL, contact page, or email for licensing inquiries | `the project repository` |
 | `<MANDATORY_LAW_REFERENCE>` | Optional reference to mandatory local statutory limits in `TERMS_OF_USE.md` | `applicable mandatory consumer and liability statutes` |
 | `<COPYRIGHT_LAW_CLAUSE>` | Applicable copyright-transferability / exclusive-usage-rights clause in the CLA | Statutory reference or common-law assignment clause |
+
+---
+
+## Versioning
+
+Each release of the Personal Use License template suite is tagged with a Semantic Version (`vMAJOR.MINOR.PATCH`, starting at `v1.0.0`) and recorded in [`CHANGELOG.md`](CHANGELOG.md):
+
+- **MAJOR** (`2.0.0`): Substantive changes to permissions, restrictions, obligations, or disclaimers.
+- **MINOR** (`1.1.0`): New templates, non-breaking clarifications, or added placeholders.
+- **PATCH** (`1.0.1`): Editorial or documentation fixes without changing legal meaning.
+
+Adopter copies reference a pinned release tag purely as **informational provenance**—future updates to this repository never retroactively alter an adopting project's local `LICENSE` or `TERMS_OF_USE.md`.
 
 ---
 
