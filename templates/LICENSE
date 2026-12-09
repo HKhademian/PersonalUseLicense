@@ -14,6 +14,8 @@ Unless explicitly excluded in writing by the Maintainer, this license applies to
 
 An individual may access and use <HOSTED_PRODUCT>, free of charge, for personal, non-commercial use and learning. A freelancer, sole proprietor, or small business may also use <HOSTED_PRODUCT>, free of charge, for its own internal <INTERNAL_USE_SCOPE>. These permissions do not allow using <PROJECT_NAME> to advise clients, prepare client work, deliver paid consulting, resell access, or provide a competing product or service to others.
 
+Any permission granted under this license is strictly momentary, non-exclusive, non-transferable, and revocable, and applies solely during the active period in which the permission is expressly in effect and made available by the Maintainer. It creates no vested, perpetual, or irrevocable right, does not retroactively cover or authorize any previous access or use, and does not cover or guarantee any future access, future versions, or continued availability.
+
 ## 2. Source code and other project materials
 
 The source code, designs, documentation, models, data arrangements, and other project materials remain protected by the rights held by their respective rightsholders. Merely viewing or downloading publicly accessible material does not grant a license to reuse it. Except for the permission in section 1 and any signed separate license, all rights are reserved. Statutory permissions and exceptions remain as stated in section 8.
@@ -44,7 +46,9 @@ Bots, agents, crawlers, scrapers, automated clients, and other automated systems
 
 The Maintainer and contributors accept no responsibility or liability for any use or misuse of <PROJECT_NAME> or project materials, or for any claim, loss, damage, cost, decision, action, omission, or consequence connected with access to, inability to use, copying, modification, distribution, commercial use, service provision, or reliance on any part of <PROJECT_NAME>. This includes errors, omissions, misleading or outdated material, conduct by users or automated systems, lost income, revenue, or benefits, regulatory or tax penalties, business interruption, and data loss. This limitation is subject to section 8.
 
-## 8. Other rights and governing terms
+## 8. Reservation of changes, revocation, and governing terms
+
+The Maintainer reserves the right at any time to change, modify, supersede, restrict, suspend, or revoke this license and any permissions under it, including with respect to any preexisting distributions, downloads, copies, releases, snapshots, or previous revisions of <PROJECT_NAME>. No prior publication, distribution, or availability creates a perpetual or irrevocable grant, and no previous, lapsed, or future access or use outside the currently active grant period is covered except under a separate written agreement signed by the Maintainer.
 
 Statutory permissions, exceptions, authorship rights, and liability that cannot be waived or excluded remain unaffected. This clause applies throughout this license and the [<PROJECT_NAME> Use Terms](TERMS_OF_USE.md). The Use Terms describe the hosted service, personal use, automated access, and accuracy notice. If a separate written license conflicts with this document, the signed separate license controls for the use it expressly covers.
 
